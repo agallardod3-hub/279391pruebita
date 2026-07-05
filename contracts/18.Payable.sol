@@ -11,7 +11,7 @@ contract Teleton {
        _;
     }
 
-    function despositar() public payable {
+    function depositar() public payable {
     }
 
     function transferownership(address nuevoowner) public isOwner {
